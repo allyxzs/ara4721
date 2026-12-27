@@ -1,0 +1,33 @@
+{
+ "n": 4721,
+ "name": "Scenography Organizer",
+ "function": "scenography organizer with cards, collections, records and shared responsibilities",
+ "palette": "#ff70a6",
+ "layout": "apron",
+ "port": 47210,
+ "defaults": [
+  24.0,
+  6.0,
+  2.0,
+  10.0
+ ],
+ "result": [
+  18.0,
+  1.8,
+  24.0,
+  25.0
+ ],
+ "inputs": [
+  "Items to organize (set pieces)",
+  "Already organized",
+  "Organized per week",
+  "Weeks available"
+ ],
+ "outputs": [
+  "Still to organize",
+  "Needed per week",
+  "Projected organized",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M22 98 V30 h34 v68 M64 98 V44 h34 v54 M14 98 h92\" fill=\"none\" stroke=\"#ff70a6\" stroke-width=\"6\" stroke-linejoin=\"round\"/><path d=\"M30 46 h18 M72 60 h18 M30 66 h18\" stroke=\"#ff70a6\" stroke-width=\"5\" stroke-linecap=\"round\"/></svg>"
+}
